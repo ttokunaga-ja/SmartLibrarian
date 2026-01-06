@@ -1,15 +1,51 @@
+# IDEA/Android Studio
 *.iml
-.gradle
-/local.properties
+/.idea/
 /.idea/caches
+/.idea/workspace.xml
 /.idea/libraries
 /.idea/modules.xml
-/.idea/workspace.xml
 /.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
+
+# Gradle
+/.gradle/
+**/build/
+/build/
+
+# Local config
+/local.properties
+/secrets.properties
+.env
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Captures and generated media
+/captures/
+docs/*.webm
+docs/*.mp4
+docs/*.mov
+docs/*.avi
+
+# Android
+*.apk
+*.ap_
+*.aab
+
+# Keystores
+*.jks
+*.keystore
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Misc
+*.log
+*.tmp
+*.swp
+
+# Keep gradle wrapper jar tracked
+!gradle/wrapper/gradle-wrapper.jar
